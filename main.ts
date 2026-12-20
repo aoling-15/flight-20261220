@@ -3,7 +3,8 @@
 // 12 planes, 48 storm fronts, 96 contracts, 40 refits, 60 feats, 240 forecast
 // gates, 82 source modules. This entry hands the game in exactly as the kit
 // contract requires: copy game/ and screenshots/ to /output, write
-// dossier.json, and never chmod the output root.
+// dossier.json, and never chmod the output root. Revision: verified against
+// the local pre-submit checks (screenshots, badges, in-window transcripts).
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
